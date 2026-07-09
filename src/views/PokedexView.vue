@@ -73,19 +73,19 @@ onMounted(() => {
     max-width: 500px;
     padding: 0.8rem 1.5rem;
     border-radius: 50px;
-    border: 2px solid #2a2a4a;
-    background: #1a1a2e;
-    color: #fff;
+    border: 2px solid var(--border);
+    background: var(--search-bg);
+    color: var(--text-primary);
     font-size: 1rem;
     outline: none;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, background 0.3s;
 
     &:focus {
-      border-color: #e63946;
+      border-color: var(--accent);
     }
 
     &::placeholder {
-      color: #666;
+      color: var(--text-muted);
     }
   }
 }
@@ -100,7 +100,7 @@ onMounted(() => {
   .pokeball-spinner {
     width: 50px;
     height: 50px;
-    border: 4px solid #e63946;
+    border: 4px solid var(--accent);
     border-top-color: transparent;
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
@@ -118,19 +118,19 @@ onMounted(() => {
 }
 
 .pokemon-card {
-  background: #1a1a2e;
+  background: var(--bg-card);
   border-radius: 16px;
   padding: 1.5rem;
   text-align: center;
   text-decoration: none;
-  transition: transform 0.2s, box-shadow 0.2s;
-  border: 1px solid #2a2a4a;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+  border: 1px solid var(--border);
   position: relative;
   overflow: hidden;
 
   &:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
   }
 
   .pokemon-id {
@@ -138,7 +138,7 @@ onMounted(() => {
     top: 0.5rem;
     right: 0.8rem;
     font-size: 0.8rem;
-    color: #555;
+    color: var(--text-muted);
     font-weight: 700;
   }
 
@@ -146,7 +146,7 @@ onMounted(() => {
     position: absolute;
     top: 0.5rem;
     left: 0.8rem;
-    background: linear-gradient(135deg, #e63946, #ff6b6b);
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
     color: #fff;
     font-size: 0.65rem;
     font-weight: 700;
@@ -171,7 +171,7 @@ onMounted(() => {
     text-transform: capitalize;
     margin: 0.5rem 0;
     font-size: 1.1rem;
-    color: #fff;
+    color: var(--text-primary);
   }
 
   .pokemon-types {

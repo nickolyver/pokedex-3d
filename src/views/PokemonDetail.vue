@@ -107,8 +107,11 @@ watch(() => route.params.id, (newId) => {
 
 .back-btn {
   display: inline-block;
-  color: #aaa;
-  margin-bottom: 1.5rem;
+  color: #e63946;
+
+  &:hover {
+    color: #e63946;
+  }
   font-size: 0.95rem;
   transition: color 0.2s;
 
@@ -127,7 +130,7 @@ watch(() => route.params.id, (newId) => {
   .pokeball-spinner {
     width: 50px;
     height: 50px;
-    border: 4px solid #e63946;
+    border: 4px solid var(--accent);
     border-top-color: transparent;
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
@@ -150,16 +153,16 @@ watch(() => route.params.id, (newId) => {
 }
 
 .info-panel {
-  background: #1a1a2e;
+  background: var(--bg-card);
   border-radius: 16px;
   padding: 2rem;
-  border: 1px solid #2a2a4a;
+  border: 1px solid var(--border);
 
   .info-header {
     margin-bottom: 1.5rem;
 
     .pokemon-id {
-      color: #555;
+      color: var(--text-muted);
       font-weight: 700;
       font-size: 0.9rem;
     }
@@ -177,7 +180,7 @@ watch(() => route.params.id, (newId) => {
   }
 
   .description {
-    color: #aaa;
+    color: var(--text-secondary);
     line-height: 1.6;
     margin-bottom: 1.5rem;
   }
@@ -190,7 +193,7 @@ watch(() => route.params.id, (newId) => {
     .meta-item {
       .label {
         display: block;
-        color: #666;
+        color: var(--text-muted);
         font-size: 0.8rem;
         text-transform: uppercase;
       }
@@ -205,7 +208,7 @@ watch(() => route.params.id, (newId) => {
     margin-bottom: 1.5rem;
 
     h4 {
-      color: #888;
+      color: var(--text-muted);
       margin-bottom: 0.5rem;
       font-size: 0.85rem;
       text-transform: uppercase;
@@ -218,7 +221,7 @@ watch(() => route.params.id, (newId) => {
     }
 
     .ability {
-      background: #2a2a4a;
+      background: var(--ability-bg);
       padding: 0.3rem 0.8rem;
       border-radius: 20px;
       font-size: 0.85rem;
@@ -228,7 +231,7 @@ watch(() => route.params.id, (newId) => {
 
   .stats {
     h4 {
-      color: #888;
+      color: var(--text-muted);
       margin-bottom: 0.8rem;
       font-size: 0.85rem;
       text-transform: uppercase;
@@ -243,19 +246,19 @@ watch(() => route.params.id, (newId) => {
 
       .stat-name {
         font-size: 0.8rem;
-        color: #aaa;
+        color: var(--text-secondary);
         font-weight: 600;
       }
 
       .stat-bar {
         height: 6px;
-        background: #2a2a4a;
+        background: var(--stat-bar-bg);
         border-radius: 3px;
         overflow: hidden;
 
         .stat-fill {
           height: 100%;
-          background: linear-gradient(90deg, #e63946, #ff6b6b);
+          background: linear-gradient(90deg, var(--accent), var(--accent-light));
           border-radius: 3px;
           transition: width 0.5s ease;
         }
@@ -271,9 +274,9 @@ watch(() => route.params.id, (newId) => {
 }
 
 .model-panel {
-  background: #1a1a2e;
+  background: var(--bg-card);
   border-radius: 16px;
-  border: 1px solid #2a2a4a;
+  border: 1px solid var(--border);
   min-height: 500px;
   display: flex;
   align-items: center;
@@ -292,7 +295,7 @@ watch(() => route.params.id, (newId) => {
     }
 
     p {
-      color: #666;
+      color: var(--text-muted);
       margin-top: 1rem;
     }
   }
